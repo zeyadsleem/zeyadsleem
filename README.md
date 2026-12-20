@@ -18,9 +18,9 @@
 
 | المشروع · Project | النتيجة · Outcome | روابط · Links |
 |---|---|---|
-| **موعد · Mawid** | حجز وإدارة عملاء للعيادات والصالونات، بمساعد ذكاء اصطناعي يرد ويحجز · Booking + client CRM with an AI receptionist for clinics & salons | [Live](https://mawid-site-prod-skiiizxy5wsdjfxi.zeyadsleem1.workers.dev) · [Code](https://github.com/zeyadsleem/mawid-ai) |
-| **منصة التوصيل · Delivery Platform** | تشغيل توصيل كامل: شحنات، تسويات مالية، تطبيق مندوب يعمل دون اتصال · Full delivery operations: shipments, money settlement, offline courier app | [Live](https://deleveryplatform-site-prod-admdupw26y2cf2au.zeyadsleem1.workers.dev) · [Code](https://github.com/zeyadsleem/delevery-platform) |
-| **نور · Noor** | منصة تعليم قرآن: باقات، حجز حصص مباشرة، متابعة تقدم · Quran teaching platform: packages, live-session booking, progress tracking | [Live](https://noor-site-prod-opughpuwy6b5lt74.zeyadsleem1.workers.dev) · [Code](https://github.com/zeyadsleem/noor-quran) |
+| **موعد · Mawid** | حجز وإدارة عملاء للعيادات والصالونات، بمساعد ذكاء اصطناعي يرد ويحجز · Booking + client CRM with an AI receptionist for clinics & salons | [Live](https://mawid.zeyadsleem1.workers.dev) · [Code](https://github.com/zeyadsleem/mawid-ai) |
+| **منصة التوصيل · Delivery Platform** | تشغيل توصيل كامل: شحنات، تسويات مالية، تطبيق مندوب يعمل دون اتصال · Full delivery operations: shipments, money settlement, offline courier app | [Live](https://delivery.zeyadsleem1.workers.dev) · [Code](https://github.com/zeyadsleem/delevery-platform) |
+| **نور · Noor** | منصة تعليم قرآن: باقات، حجز حصص مباشرة، متابعة تقدم · Quran teaching platform: packages, live-session booking, progress tracking | [Live](https://noor.zeyadsleem1.workers.dev) · [Code](https://github.com/zeyadsleem/noor-quran) |
 | **مملكة النحل · Beeking Etman** | متجر حقيقي يعمل بـ192 منتجًا وسلة ودفع · A real operating store with 192 products, cart & checkout | [Live](https://beeking-etman-website.pages.dev) · [Code](https://github.com/zeyadsleem/beeking-etman-website) |
 
 ## ما أبنيه · What I build
