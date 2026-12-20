@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/65178857?v=4" width="120" alt="Zeyad Sleem" />
-
 # زياد سليم · Zeyad Sleem
 
 ### مهندس برمجيات — أبني منصات ويب متكاملة من الفكرة للإطلاق
